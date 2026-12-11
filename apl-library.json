@@ -1,0 +1,20 @@
+{
+  "name": "mkdocs_multirepo_plugin",
+  "package": "mkdocs-multirepo-plugin",
+  "version": "1.0.0",
+  "title": "مكتبة mkdocs_multirepo_plugin للغة APL",
+  "description": "مكتبة mkdocs_multirepo_plugin للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_multirepo_plugin.",
+  "entry": "mkdocs_multirepo_plugin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mkdocs-multirepo-plugin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mkdocs_multirepo_plugin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_multirepo_plugin"
+}
